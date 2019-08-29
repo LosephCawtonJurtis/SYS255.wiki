@@ -11,6 +11,7 @@ In this lab we were given access to a number of virtual machines through Vsphere
 
 There is a diagram that may not be important enough to warrant the fear it evokes in me that displays the network architecture for this week.
 ![](https://user-images.githubusercontent.com/54682392/63981250-439b6380-ca8c-11e9-9f90-a3a69dd72817.png)
+
 I can see that the middle network is a WAN which I think my LAN is included in and I guess the red circles are the subnets dividing them(based on what was said in class) and while I can surmise generally what it's trying to say, I couldn't explain it to someone else with any sort of confidence if they asked me to.
 
 [[fw01]] seems simple enough. I think that it's just a shell that allows me to configure the [[OPNsense]] firewall but again I'm very uncertain as to what else this has to offer.
