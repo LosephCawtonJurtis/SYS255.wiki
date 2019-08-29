@@ -1,3 +1,7 @@
+[[Home]]
+
+[[Tech Journal]]
+
 * 8/29/2019 Lab 1 Connecting a VM to the internet through [[Vsphere]] with an [[OPNsense]] firewall
 
 # Description
@@ -8,3 +12,4 @@ In power shell neither "man" nor "help" will display the information you're look
 
 
 
+[[Tech Journal Entry #2]]
