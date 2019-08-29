@@ -21,7 +21,7 @@ I had some general difficulties navigating [[Vsphere]]'s UI but that will become
 The interfaces that the LAN and WAN operate on are called em0 and em1 and this may just be a naming convention but I'd like to know more about what is going on here as right now I'm clueless.
 
 ### Notes
-In power shell neither "man" nor "help" will display the information you're looking for add " \?" after the command to view it's modifiers.
+In power shell neither "man" nor "help" will display the information you're looking for add " \\?" after the command to view it's modifiers.
 
 
 
