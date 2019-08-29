@@ -1,6 +1,6 @@
 # Joseph's Tech Journal
 
-[[Tech Journal]]
+# [[Tech Journal]]
 
 [[Networking]]
 
