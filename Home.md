@@ -4,4 +4,6 @@
 
 [[Networking]]
 
+[[Vocab]]
+
 Yeehaw Gamers
