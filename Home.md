@@ -1,4 +1,4 @@
-#Joseph"s Tech Journal
+# Joseph's Tech Journal
 
 [[Tech Journal Entry #1]]
 
