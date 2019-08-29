@@ -1,5 +1,6 @@
 # Joseph's Tech Journal
 
-[[Tech Journal Entry #1]]
+[[Tech Journal]]
+[[Networking]]
 
 Yeehaw Gamers
