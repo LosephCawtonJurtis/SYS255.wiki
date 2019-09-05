@@ -17,3 +17,5 @@ The Internet is connected via IP addresses. The DNS converts the name/URL of web
 [[The Registry]]
 
 [[The Authoritative Name Servers]]
+
+[[Records]]
