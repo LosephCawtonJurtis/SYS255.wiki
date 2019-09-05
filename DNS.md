@@ -6,9 +6,9 @@
 
 The Internet is connected via IP addresses. The DNS converts the name/URL of websites into the IP address used to navigate to that website. 
 
-[[The Root]]
-
 [[The Resolving Name Server]]
+
+[[The Root]]
 
 [[The Top Level Domain Name Servers]]
 
