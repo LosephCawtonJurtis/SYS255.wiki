@@ -4,7 +4,7 @@
 
 [[DNS]]
 
-[[The Resolving Name Servers]]
+[[The Resolving Name Server]]
 
 * The Root Name Servers
 
