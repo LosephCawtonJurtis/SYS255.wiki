@@ -20,7 +20,7 @@ I can see that the middle network is a WAN which I think my LAN is included in a
 
 4) The interfaces that the LAN and WAN operate on are called em0 and em1 and this may just be a naming convention but I'd like to know more about what is going on here as right now I'm clueless.
 
-5) Midway through the assignment we define the IPv4 properties of [[wks01]] and the subnet mask, default gateway, and DNS server all have the same information across the class. However the preferred IP address also uses 10.0.5.100 for everyone, this confuses me because shouldn't this cause errors? My specific IP address ended in 143 and this seems like the place where I would input that but I didn't(nor did the to sitting next to me so I don't believe it was just a lucky error on my end) and I can't even remember where I did.
+5) Midway through the assignment we define the IPv4 properties of [[wks01]] and the subnet mask, default gateway, and DNS server all have the same information across the class. However the preferred IP address also uses 10.0.5.100 for everyone, this confuses me because shouldn't this cause errors? My specific IP address ended in 143 and this seems like the place where I would input that but I didn't(nor did the two others sitting next to me so I don't believe it was just a lucky error on my end) and I can't even remember where I did.
 ![](https://user-images.githubusercontent.com/54682392/63981990-3469e500-ca8f-11e9-8cab-4cf8e163f5bd.png)
 
 ### Notes
