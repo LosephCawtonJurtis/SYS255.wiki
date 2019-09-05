@@ -8,7 +8,7 @@ The Internet is connected via IP address. The DNS converts the name/URL of websi
 
 [[The Root]]
 
-[[]]
+[[The Resolving Name Server]]
 
 [[]]
 
