@@ -5,7 +5,7 @@
 [[Networking Tools]]
 
 # Wireshark
-XWireshark is a tool that allows you to monitor data flowing through a network and view packets being sent back and fourth. During week 2, as a sublab we used it to monitor primarily [[DNS]] packets and recover data about pings made to various destinations from the network.
+Wireshark is a tool that allows you to monitor data flowing through a network and view packets being sent back and fourth. During week 2, as a sublab we used it to monitor primarily [[DNS]] packets and recover data about pings made to various destinations from the network.
 
 Wireshark Tips
 
