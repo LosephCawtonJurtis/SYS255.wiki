@@ -2,10 +2,8 @@
 
 # [[Tech Journal]]
 
-[[Networking]]
+[[Networking]] Topics related to Networking and further information
 
-[[Vocab]]
+[[Vocab]] A list of terms that should be understood relating to Networking and Cyber Security
 
-[[Further Research]]
-
-## Yeehaw Gamers
+[[Further Research]] Items from labs that I've struggled with that should be developed further
