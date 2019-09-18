@@ -8,6 +8,8 @@
 
 [[Virtual Machines]]
 
+[[Linux Command Line]]
+
 ~[[Windows OS]]~
 
 
