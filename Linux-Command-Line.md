@@ -13,5 +13,5 @@ The Linux command line is what allows a user to directly interface with with the
 |ls|lists items in a directory|
 |ifconfig|presents data about the network you're connected to, do not confuse it with "ipconfig" from windows because you already embarrassed your self in that manner|
 |traceroute|displays data on the hops between you and a destination ip address not to be confused with "tracert" from windows|
-| `"|"` |pipe command, basically allows two commands to operate one feeding into the other but its true potential is beyond me as of now. **I find this command very intimidating**|
+| pipe is the tall line but markdown won't let me show it because of the way tables work |pipe command, basically allows two commands to operate one feeding into the other but its true potential is beyond me as of now. **I find this command very intimidating**|
 |grep|Finds something??|
