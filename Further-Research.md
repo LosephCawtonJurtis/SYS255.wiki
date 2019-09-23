@@ -12,6 +12,11 @@
 
 [[VIM]]
 
+[[Automation]]
+
+[[Playing with Windows]]
+
+
 ~[[Windows OS]]~
 
 
