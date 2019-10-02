@@ -1,49 +1,17 @@
 SYS-250 Quiz Fuckshit
 
 
-Notes Alex took from class:	1
-Resources:	2
-Assessment:	2
-Tips:	2
-Criteria:	3
-How to redo 5 weeks of work:	4
-LAB 01	4
-LAB 02	5
-LAB 03	6
-LAB 04	7
-Linux File Permissions Assignment	8
-Securing SSH Assignment	8
-LAB 05	9
-Notes Alex took from class:
-Order of downloads/ things you can download: firewall (fw; free), cent (dhcp; free), server (ad; trial), client(wks; trial) -- download isos; use in VMware Workstation
-Virtual Network Editor
-Bridge WAN on net1, bridge LAN on 10.0.5.0 (VM1-VMnet5) 
-We need to create a network, so install firewall first
-VM1 = fw01
-create NIC1 (WAN, DHCP) and NIC2 (LAN, “10.0.0.0/24”)
-Change Net Adapter to Bridged [WAN]
-Add Network Card > NAT (Custom VMnet5) [LAN]
-VM2 = wks01
-NIC1 (LAN)
-VM3 = ad01
-on LAN
-VM4 = dhcp01
-on LAN
-avoid using live snapshots (perhaps take snapshot after shutting down machine in after completing each part)
-Have several things to do at a time… time management to work on other things while something is installing or being stupid
-I should screenshot all the configs for the ad01 and the ipconfig info for each other machine
-Resources:
-LAB 01 - Win10 config
-LAB 02 - Server 2019, ADDS, DNS
-LAB 03 - Linux Config
-LAB 04 - DHCP
-LAB 05 - ADDS/GP
 Assessment:
 Configure a firewall
+
 Domain Controller -- configure ADDS
+
 DHCP Server
+
 Join a workstation to the domain and network via DHCP
+
 Tips:
+
 Allow RFC 1918 on OpnSense after configuration
 DHCP and ADDS  can be build in parallel
 In all cases, the netmask is 255.255.255.0
@@ -55,19 +23,27 @@ Close all windows ip configuration windows for changes to take effect
 PTR records, refresh the page
 
 Default Passwords for Downloaded things:
+
 CentOS: you configure it
+
 OPNsense/Firewall: root / opnsense
+
 Windows 10: you configure it
+
 Win Server 2016: you configure it
+
 Criteria:
 
 How to redo 5 weeks of work:
 AD : install the things
+
 LAB 01
+
 To add the firewall (fw01):
 Open Actions > Edit settings > Set the adapters to the correct LAN and WAN
 Assign the first network adapter to WAN, second network adapter to LAN-yourname
  The default username and password for opnsense is root/Ch@mpl@1n!19
+
 Reassign Interfaces: 
 Select option 1 
 Do not configure VLANs now
@@ -93,6 +69,7 @@ LAN IP address: 10.0.5.2, 24-bit submask
 no upstream LAN gateway, no DHCP
 bypass IPv6 configuration
 do not enable DHCP, do not revert HTTP
+
 Configure Win10 machine
 Network Adapter 1 = LAN-yourname
 IPv4 Properties:
@@ -114,6 +91,7 @@ System Wizard:  Set Root Password
 Up to you.  If you set it you need to remember it.
 test… you should now be able to ping fw01 to champlain.edu through option 8
 test… workstation should also be able to ping to the internet
+
 LAB 02
 Server 2019 set Network adapter 1 to be LAN
 Skip the product key, windows will continue without it
@@ -127,11 +105,14 @@ If prompted, select yes for the discoverable option
 Set time to UTC-5:00 Easter Time
 Computer name ad01-yourname
 reboot
+
  Check networking(whoami, ping google)
  In server manager, from the manage menu, select Manage -> add roles and features
  Active Directory Domain Services -> Add Features then select Active Directory Domain Services
 Choose restart destination server option, select yes
+
 Promotion
+
 In top right click the flag, click the link that says “promote this server to a domain controller”
 This will open a configuration wizard, select add a new forest, name it yourname.local
 DNS Error - Don’t give a shit, literally doesn’t matter
