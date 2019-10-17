@@ -7,3 +7,5 @@
 [[Tech Journal entry #3]]  9/15/2019 6:36pm
 
 [[Tech Journal Entry #4]]  9/23/2019 9:02pm
+
+[[Tech Journal Entry #5]]  10/1702019 12:09pm
