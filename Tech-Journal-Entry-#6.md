@@ -1,0 +1,1 @@
+# Tech journal pieces for those labs that do not have one yet
