@@ -1,7 +1,7 @@
 # Bash scripting
 
 Filtered Ping scripts
-`#!/bin/bash
+ #!/bin/bash
  for i in $(seq 1 10);
     do
     ping -c1 192.168.4.$i 2>&1 >/dev/null (could also be 1>/dev/null 2>/dev/null)
@@ -10,7 +10,7 @@ Filtered Ping scripts
     then ping -c1 192.168.4.$i
     else echo "faliure"
     fi
-done
-`
+ done
+
 
 # Important shit `$?` refers to the exit status of the last command it will evaluate to 0 if it was successful and 1 if it failed
