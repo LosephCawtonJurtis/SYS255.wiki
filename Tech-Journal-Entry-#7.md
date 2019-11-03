@@ -2,7 +2,7 @@
 
 Filtered Ping scripts
 
- #!/bin/bash
+`#!/bin/bash
 
  for i in $(seq 1 10);
 
@@ -20,7 +20,7 @@ Filtered Ping scripts
 
     fi
 
- done
+ done`
 
 
 # Important shit `$?` refers to the exit status of the last command it will evaluate to 0 if it was successful and 1 if it failed
