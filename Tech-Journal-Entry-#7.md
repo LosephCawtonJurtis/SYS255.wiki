@@ -24,3 +24,9 @@ Filtered Ping scripts
 
 
 # Important shit `$?` refers to the exit status of the last command it will evaluate to 0 if it was successful and 1 if it failed
+
+useful:
+
+https://www.linuxquestions.org/questions/linux-newbie-8/check-if-ping-is-successful-4175605959/
+
+https://unix.stackexchange.com/questions/7704/what-is-the-meaning-of-in-a-shell-script
